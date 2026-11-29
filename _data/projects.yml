@@ -9,6 +9,13 @@
   summary: "Codegeist 2026 Forge app — verified LLM repair of Terraform/Kubernetes security issues for Jira + Rovo."
   tags: ["Forge", "Jira", "Rovo", "Terraform", "Kubernetes", "LLM"]
 
+- name: "spendguard"
+  category: "devsecops"
+  repo: "https://github.com/shohrabniaz/spendguard"
+  language: "Python"
+  summary: "Policy guardrail that sits between an LLM agent's payment tool call and the PayPal Orders API, deciding allow / human-review / block before any money moves, then appending every decision to a SHA-256 hash-chained, tamper-evident evidence log."
+  tags: ["Python", "LLM agents", "PayPal", "Policy guardrails", "Evidence log"]
+
 - name: "ease-bot"
   category: "devsecops"
   repo: "https://github.com/shohrabniaz/ease-bot"
@@ -53,8 +60,8 @@
 
 - name: "Do Scanner-Passing LLM Security Fixes Still Deploy?"
   category: "research"
-  summary: "Planned empirical study applying LLM-generated repairs to misconfigured Terraform and Kubernetes artefacts, then testing whether fixes that pass static analysers (Checkov, KICS, Trivy) still validate, plan and deploy in a sandboxed cluster/cloud environment."
-  status: "In preparation — no results yet"
+  summary: "Completed 499-artefact dual-model empirical study (Gemini and Groq) over 300 Kubernetes manifests and 199 Terraform modules: LLM-generated repairs are re-scanned (Checkov, Trivy) and checked for deployability (Kubernetes dry run, terraform validate/plan) and structural preservation. Results preliminary; paper in preparation, targeting EASE 2027 (not yet submitted)."
+  status: "In preparation — study complete"
   tags: ["Empirical SE", "LLM", "Terraform", "Kubernetes", "DevSecOps"]
 
 - name: "Verified, Cross-Layer LLM Repair of IaC Security Misconfigurations"

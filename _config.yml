@@ -7,7 +7,7 @@ url: "https://www.shohrabniaz.com"
 baseurl: ""
 
 title: "Shohrab Hossen Niaz"
-tagline: "Cyber Security researcher & Senior DevOps / Platform Engineer"
+tagline: "Senior DevOps & Security Researcher"
 description: >-
   Shohrab Hossen Niaz (Niaz) — MSc Cyber Security & Forensics researcher at the
   University of the Sunshine Coast and Senior DevOps, Platform & Cloud Security
@@ -23,13 +23,16 @@ github_username: "shohrabniaz"
 linkedin_username: "shohrabniaz"
 orcid_id: "0009-0003-3036-4382"
 
-# Verified public profiles (rel=me + Contact page + Person sameAs)
-# Intentionally omit Facebook, Instagram, and the legacy github.io site.
+# Verified public profiles (rel=me + Contact page + Person sameAs).
+# Facebook and Instagram URLs are the exact profile links carried over from the
+# legacy shohrabniaz.github.io site. Legacy github.io site itself is omitted.
 profiles:
   github: "https://github.com/shohrabniaz"
   linkedin: "https://www.linkedin.com/in/shohrabniaz/"
   scholar: "https://scholar.google.com/citations?user=V3Vwc2EAAAAJ"
   orcid: "https://orcid.org/0009-0003-3036-4382"
+  facebook: "https://www.facebook.com/angryniaz/"
+  instagram: "https://www.instagram.com/shohrabniaz/"
 
 # CV downloads
 academic_cv: "assets/pdf/Shohrab-Hossen-Niaz_Academic-CV.pdf"
@@ -48,6 +51,8 @@ social:
     - "https://www.linkedin.com/in/shohrabniaz/"
     - "https://scholar.google.com/citations?user=V3Vwc2EAAAAJ"
     - "https://orcid.org/0009-0003-3036-4382"
+    - "https://www.facebook.com/angryniaz/"
+    - "https://www.instagram.com/shohrabniaz/"
 
 # Apply the social preview image to every page (jekyll-seo-tag reads page.image).
 # Exclude CV PDFs from jekyll-sitemap (static files under assets/pdf).
