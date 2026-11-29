@@ -11,8 +11,8 @@ works:
   - title: "Do Scanner-Passing LLM Security Fixes Still Deploy? An Empirical Study on Terraform and Kubernetes"
     status: "In preparation"
     details:
-      - "Planned study: apply LLM-generated repairs to misconfigured Terraform and Kubernetes artefacts, then check whether fixes that pass static analysers (e.g. Checkov, KICS, Trivy) still validate, plan and deploy in a sandboxed cluster/cloud environment. No results yet."
-      - "Builds on LLMSecConfig (Ye, Le & Babar, MSR 2025). Discussed with Dr Triet H. M. Le and Prof M. Ali Babar (CREST, Adelaide University), 22 Oct 2026. Target venue: EASE 2027."
+      - "Dual-model study completed over 499 artefacts (300 Kubernetes manifests and 199 Terraform modules): two LLMs (Gemini Flash-Lite and the open-weight gpt-oss-120b via Groq) each repaired every artefact, after which repairs were re-scanned (Checkov, Trivy) and checked for deployability with a Kubernetes dry run and terraform validate/plan, then compared structurally against the original. Results are preliminary; the paper is in preparation."
+      - "Builds on LLMSecConfig (Ye, Le & Babar, MSR 2025). Discussed with Dr Triet H. M. Le and Prof M. Ali Babar (CREST, Adelaide University), 22 Oct 2026. Target venue: EASE 2027 (in preparation; not yet submitted)."
 
   - title: "Verified, Cross-Layer LLM Repair of IaC Security Misconfigurations"
     status: "Research proposal — Draft v2, Oct 2026"
@@ -23,21 +23,20 @@ works:
 # All entries are NOT peer-reviewed.
 publications:
   - title: "Do Scanner-Passing LLM Security Fixes Still Deploy? An Empirical Study on Terraform and Kubernetes"
-    venue: "Target venue: EASE 2027"
+    venue: "Target venue: EASE 2027 (not yet submitted)"
     status: "In preparation"
-    note: "Not peer-reviewed. Working study; no results yet."
+    note: "Not peer-reviewed. 499-artefact dual-model study (Gemini and Groq) complete; results preliminary and the manuscript is in preparation."
 
   - title: "Verified, Cross-Layer LLM Repair of IaC Security Misconfigurations"
     venue: "Research proposal"
     status: "Draft v2, Oct 2026"
     note: "Not peer-reviewed. Proposal artefact only."
 
-# Research statement PDF slot — file not authored yet (TODO for Niaz).
+# Research statement PDF (published). Kept out of the search index via robots.txt.
 research_statement:
   title: "Research Statement"
-  status: "Placeholder"
-  path: null
-  note: "PDF not yet available — to be added by Niaz."
+  path: "assets/pdf/Shohrab-Hossen-Niaz_Research-Statement.pdf"
+  note: "A PhD research statement on trustworthy LLM-driven security repair for Infrastructure-as-Code and cloud-native systems — accepting an automated fix only when there is evidence it still deploys, preserves behaviour and imports no new risk."
 
 education:
   - degree: "MSc Cyber Security & Forensics"

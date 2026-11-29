@@ -1,6 +1,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  {%- comment -%}
+    Content-Security-Policy via <meta> — GitHub Pages cannot set response headers.
+    Scoped to what the site actually loads: self assets, inline theme/JSON-LD
+    scripts and inline style attributes, and Google Fonts (CSS on googleapis,
+    font files on gstatic). frame-ancestors / HSTS / Permissions-Policy cannot be
+    set from a meta tag and are documented as Cloudflare rules in the PR.
+  {%- endcomment -%}
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; connect-src 'self'; form-action 'self'; frame-ancestors 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 
@@ -34,11 +44,18 @@
        | replace: '\u0026amp;', '\u0026'
   }}
 
+  {%- comment -%} OG image dimensions + alt (jekyll-seo-tag emits only og:image). {%- endcomment -%}
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Shohrab Hossen Niaz — Senior DevOps engineer and Cyber Security researcher, Adelaide">
+
   {%- comment -%} Verified identity links for search / IndieWeb (rel=me). {%- endcomment -%}
   <link rel="me" href="{{ site.profiles.github }}">
   <link rel="me" href="{{ site.profiles.linkedin }}">
   <link rel="me" href="{{ site.profiles.scholar }}">
   <link rel="me" href="{{ site.profiles.orcid }}">
+  <link rel="me" href="{{ site.profiles.facebook }}">
+  <link rel="me" href="{{ site.profiles.instagram }}">
 
   {%- comment -%}
     Person JSON-LD: use a Liquid-built string so "&" is not HTML-escaped to "&amp;"
@@ -50,7 +67,7 @@
     "@type": "Person",
     "@id": "https://www.shohrabniaz.com/#person",
     "name": "Shohrab Hossen Niaz",
-    "alternateName": ["Shohrab Niaz", "Niaz", "Shohrab H. Niaz"],
+    "alternateName": ["Md Shohrab Hossen Niaz", "Shohrab Niaz", "Niaz", "Shohrab H. Niaz"],
     "url": "https://www.shohrabniaz.com/",
     "image": "https://www.shohrabniaz.com/assets/img/profile.jpg",
     "email": "mailto:niaz@shohrabniaz.com",
@@ -79,7 +96,9 @@
       "https://github.com/shohrabniaz",
       "https://www.linkedin.com/in/shohrabniaz/",
       "https://scholar.google.com/citations?user=V3Vwc2EAAAAJ",
-      "https://orcid.org/0009-0003-3036-4382"
+      "https://orcid.org/0009-0003-3036-4382",
+      "https://www.facebook.com/angryniaz/",
+      "https://www.instagram.com/shohrabniaz/"
     ]
   }
   </script>
@@ -89,6 +108,11 @@
   <link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=JetBrains+Mono:wght@400;500&display=swap">
+  {%- comment -%}
+    Trimmed Google Fonts: drop the Newsreader variable optical-size axis (6..72)
+    and all italics — the UI uses no italic serif — leaving three static weights,
+    which cuts the font payload substantially. preconnect + display=swap kept.
+  {%- endcomment -%}
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 </head>

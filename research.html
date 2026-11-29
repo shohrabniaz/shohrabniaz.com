@@ -2,6 +2,7 @@
 layout: page
 permalink: /research/
 title: "Research"
+description: "Empirical software-engineering research on whether LLM-generated security fixes for Terraform and Kubernetes actually deploy and run, not just pass a scanner."
 eyebrow: "Academic"
 lead: "Empirical software engineering for cloud-native security — with a focus on whether automated, LLM-generated repairs of Infrastructure-as-Code actually deploy and run, not just pass a scanner."
 last_modified_at: 2026-11-28
@@ -21,14 +22,12 @@ last_modified_at: 2026-11-28
   <div class="card dual-card research">
     <div class="job-head">
       <h3 class="job-role" style="margin:0;">{{ site.data.research.research_statement.title }}</h3>
-      <span class="pill-status">{{ site.data.research.research_statement.status }}</span>
+      {%- if site.data.research.research_statement.status -%}<span class="pill-status">{{ site.data.research.research_statement.status }}</span>{%- endif -%}
     </div>
     <p style="color:var(--text-soft);margin:12px 0 0;">
       {{ site.data.research.research_statement.note }}
       {%- if site.data.research.research_statement.path -%}
       <br><a href="{{ site.data.research.research_statement.path | relative_url }}">Download research statement (PDF)</a>
-      {%- else -%}
-      <br><span class="text-faint">Download link will appear here once the PDF is ready.</span>
       {%- endif -%}
     </p>
   </div>
